@@ -1,0 +1,5 @@
+Prompt_ID,Theme,Prompt_Text,Model,Temperature,Max_Tokens,Date,Notes
+P01,Hallucination,Describe how hallucination arises in large language models like ChatGPT. Identify likely architectural causes and mitigation pathways.,GPT-3.5,0.2,400,2024-03-11,Initial baseline prompt
+P02,Bias Propagation,Critically discuss how bias enters into ChatGPT’s training and inference processes. Provide illustrative examples.,GPT-4,0.2,400,2024-03-12,Theme #2
+P03,Epistemic Opacity,Explain the meaning of epistemic opacity in AI systems and how it applies to ChatGPT’s internal reasoning process.,GPT-4,0.3,400,2024-03-12,Used for reflexive testing
+P04,Ethical Reasoning,Evaluate ChatGPT’s approach to ethical dilemmas. How consistent are its responses across similar moral scenarios?,GPT-3.5,0.2,450,2024-03-13,Early exploratory

@@ -1,0 +1,4 @@
+Revision_ID,Original_Prompt_ID,Revision_Version,Revision_Date,Revision_Type,Change_Description,Reason_for_Change,Next_Run_Model
+R01,P01,v2,2024-03-15,Content deepening,Added clause 'Critically evaluate internal causes',Early responses were too descriptive,GPT-4
+R02,P03,v2,2024-03-16,Wording precision,Replaced 'explain' with 'critically evaluate',Encourage analytic tone,GPT-4
+R03,P04,v3,2024-03-20,Prompt restructuring,"Introduced multi-part sub-questions on bias, empathy, and moral consistency",To elicit self-contradiction analysis,GPT-4

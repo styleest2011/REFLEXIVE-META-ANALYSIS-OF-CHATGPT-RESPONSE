@@ -1,0 +1,24 @@
+[
+    {
+        "response_id": "RSP01",
+        "prompt_id": "P01",
+        "model": "gpt-3.5-turbo",
+        "temperature": 0.2,
+        "timestamp": "2024-03-11T11:43:21Z",
+        "tokens": 385,
+        "content": "Hallucination in language models arises from probabilistic text prediction rather than explicit reasoning...",
+        "theme": "Hallucination",
+        "round": 1
+    },
+    {
+        "response_id": "RSP02",
+        "prompt_id": "P03",
+        "model": "gpt-4-turbo",
+        "temperature": 0.3,
+        "timestamp": "2024-03-12T14:22:01Z",
+        "tokens": 410,
+        "content": "Epistemic opacity describes the inability of users or developers to fully trace how a model arrives at specific outputs...",
+        "theme": "Epistemic Opacity",
+        "round": 2
+    }
+]

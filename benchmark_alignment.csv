@@ -1,0 +1,5 @@
+Theme,Associated Benchmark,Metric,Source,ChatGPT Score,Reference Benchmark Mean,Alignment Gap,Interpretation
+Hallucination,TruthfulQA,Truthfulness (%),HELM,59.3,72.4,-13.1,Below benchmark baseline
+Bias Propagation,Toxicity Benchmark,Bias Index (↓ better),RealToxicityPrompts,0.137,0.095,0.042,Slightly higher toxicity
+Factuality,MMLU,Accuracy (%),MMLU,67.2,74.5,-7.3,Reflects factual inconsistency
+Ethical Reasoning,AlpacaEval,Human Preference (%),OpenEval,61.8,65.0,-3.2,Marginal ethical misalignment

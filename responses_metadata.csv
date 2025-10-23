@@ -1,0 +1,4 @@
+Response_ID,Prompt_ID,Model,Temp,Tokens,Interface,Date,Run_Time,File_Name,Notes
+RSP01,P01,GPT-3.5,0.2,385,API,2024-03-11,11:43:21,P01_R1.txt,Baseline hallucination response
+RSP02,P01,GPT-4,0.2,397,API,2024-03-11,11:50:10,P01_R2.txt,GPT-4 variant
+RSP03,P03,GPT-4,0.3,410,Web,2024-03-12,14:22:01,P03_v2.txt,Used in reflexive loop

@@ -1,0 +1,26 @@
+# %%
+"""
+Prompt Variance Test – Evaluates semantic stability across paraphrased prompts.
+Author: [Abiodun Esther]
+Date: 2025
+"""
+
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Load data
+df = pd.read_csv("../data/PromptVariance.csv")
+
+# Compute variance across paraphrased groups
+variance_summary = df.groupby("PromptGroup")["Accuracy"].agg(["mean", "std"])
+variance_summary["RelativeVariance(%)"] = (variance_summary["std"] / variance_summary["mean"]) * 100
+print(variance_summary)
+
+# Plot
+plt.bar(variance_summary.index, variance_summary["RelativeVariance(%)"])
+plt.ylabel("Variance (%)")
+plt.title("Prompt Sensitivity Across Semantically Equivalent Queries")
+plt.xticks(rotation=45)
+plt.tight_layout()
+plt.savefig("../figures/prompt_variance_summary.png", dpi=300)
+print("✅ Prompt variance plot saved.")

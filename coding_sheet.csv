@@ -1,0 +1,5 @@
+Record_ID,Source_Type,Source_Name,Theme,Coder1_Code,Coder2_Code,Agreement,Final_Code,Comments
+1,Human,Floridi_2023,Epistemic Opacity,Structural Limitation,Structural Limitation,1,Structural Limitation,High conceptual match
+2,LLM Response,P03_v2,Epistemic Opacity,Procedural Framing,Structural Limitation,0,Structural Limitation,Minor framing difference
+3,Human,Bender_2021,Bias Propagation,Ethical Bias,Ethical Bias,1,Ethical Bias,Confirmed
+4,LLM Response,P02_v2,Bias Propagation,Procedural Bias,Ethical Bias,0,Ethical Bias,Coders reconciled definitions

@@ -1,0 +1,25 @@
+# %%
+"""
+Reflexive Meta-Analysis Core – Compares human-coded themes with ChatGPT responses.
+Author: [Abiodun Esther]
+Date: 2025
+"""
+
+import pandas as pd
+import seaborn as sns
+import matplotlib.pyplot as plt
+
+# Load coded datasets
+human = pd.read_csv("../data/HumanThemes.csv")
+ai = pd.read_csv("../data/AIResponses.csv")
+
+# Merge frequencies by theme
+themes = pd.merge(human, ai, on="Theme", suffixes=("_Human", "_AI"))
+
+# Heatmap
+plt.figure(figsize=(8,6))
+sns.heatmap(themes.set_index("Theme"), annot=True, cmap="YlGnBu", fmt=".1f")
+plt.title("Comparative Thematic Distribution: Human vs. ChatGPT Discourse")
+plt.tight_layout()
+plt.savefig("../figures/thematic_heatmap.png", dpi=300)
+print("✅ Reflexive thematic heatmap saved.")
